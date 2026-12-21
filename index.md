@@ -18,6 +18,9 @@
 ---
 ### 相關資訊連結
 
+- 第一批地政過戶收件
+![image](https://github.com/user-attachments/assets/dbcf1390-d378-4e56-97c6-c40f0567e7ad)
+
 - 第一次保存登記公告  
 ![image](https://github.com/user-attachments/assets/e04399a3-e983-46d3-a4d6-2f07041ac98c)
 
